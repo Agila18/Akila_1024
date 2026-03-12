@@ -1,0 +1,8 @@
+.env
+*.pkl
+__pycache__/
+logs/
+*.jsonl
+*.csv
+pip_out.txt
+.ipynb_checkpoints/
